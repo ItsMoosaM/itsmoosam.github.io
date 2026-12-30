@@ -31,6 +31,7 @@ content:
             - { value: web, label: Web Development }
             - { value: other, label: Other }
       - { name: status, type: select, required: true, options: { values: [ongoing, completed, hiatus, future] } }
+      - { name: difficulty, label: Difficulty (optional), type: select, options: { values: [beginner, intermediate, advanced] } }
       - { name: featured, label: Show on home page, type: boolean }
       - { name: order, label: Order (lower is first), type: number }
       - { name: year, label: Year (optional), type: string }
