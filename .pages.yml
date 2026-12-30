@@ -1,7 +1,15 @@
 # Settings for the form editor at https://app.pagescms.org
 media:
-  input: images
-  output: /images
+  - name: images
+    label: Images
+    input: images
+    output: /images
+  - name: documents
+    label: Resume
+    input: files
+    output: /files
+    extensions: [pdf]
+    rename: safe
 
 content:
   - name: projects
@@ -54,7 +62,7 @@ content:
       - { name: tagline, type: string }
       - { name: photo, type: image }
       - { name: about, type: text }
-      - { name: resume, label: Resume path, type: string }
+      - { name: resume, label: Resume (PDF), type: file, options: { media: documents, extensions: [pdf] } }
       - { name: form_action, label: Contact form address, type: string }
       - name: socials
         type: object
