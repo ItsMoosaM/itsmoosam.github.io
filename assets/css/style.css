@@ -405,3 +405,4 @@ header nav a[aria-current],.button{text-shadow:none!important}
 /* footer dividers run edge to edge */
 footer{max-width:none;width:100%;box-sizing:border-box;margin-left:0;margin-right:0}
 header.top{max-width:none;width:100%;box-sizing:border-box;margin:0;padding-left:max(20px,calc((100% - 1040px)/2));padding-right:max(20px,calc((100% - 1040px)/2))}
+footer .row a.resume-link{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}

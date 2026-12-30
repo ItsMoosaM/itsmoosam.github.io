@@ -1,0 +1,7 @@
+# Difficulty levels, easiest first. Use an id in a project: difficulty: beginner
+- id: beginner
+  name: Beginner
+- id: intermediate
+  name: Intermediate
+- id: advanced
+  name: Advanced

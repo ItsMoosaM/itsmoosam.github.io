@@ -11,12 +11,13 @@ document.getElementById('theme').addEventListener('click', () => {
 const filters = document.querySelector('.filters');
 if (filters) {
   const params = new URLSearchParams(location.search);
-  const state = { type: params.get('type') || '', status: params.get('status') || '' };
+  const state = { type: params.get('type') || '', status: params.get('status') || '', difficulty: params.get('difficulty') || '' };
   const apply = () => {
     let shown = 0;
     document.querySelectorAll('#all .card').forEach(card => {
       const ok = (!state.type || card.dataset.types.split(' ').includes(state.type)) &&
-                 (!state.status || card.dataset.status === state.status);
+                 (!state.status || card.dataset.status === state.status) &&
+                 (!state.difficulty || card.dataset.difficulty === state.difficulty);
       card.hidden = !ok;
       if (ok) shown++;
     });

@@ -14,6 +14,10 @@ permalink: /projects/
     <button type="button" data-key="status" data-value="">Any status</button>
     {% for s in site.data.statuses %}<button type="button" data-key="status" data-value="{{ s.id }}">{{ s.name }}</button>{% endfor %}
   </div>
+  <div class="row" role="group" aria-label="Filter by difficulty">
+    <button type="button" data-key="difficulty" data-value="">Any difficulty</button>
+    {% for d in site.data.difficulties %}<button type="button" data-key="difficulty" data-value="{{ d.id }}">{{ d.name }}</button>{% endfor %}
+  </div>
 </div>
 <p id="count" role="status"></p>
 <div class="grid" id="all">
