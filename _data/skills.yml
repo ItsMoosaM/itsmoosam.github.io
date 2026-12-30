@@ -1,0 +1,9 @@
+# Add a group or an item; the page updates itself.
+- group: Programming
+  items: [General Programming]
+- group: 3D and Animation
+  items: [3D Modeling and Animation, Blender]
+- group: Game Development
+  items: [Game Design with Unity]
+- group: Academics
+  items: [95% average in STEM courses]

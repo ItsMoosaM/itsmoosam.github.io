@@ -1,0 +1,22 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+---
+{% assign projects = site.projects | sort: 'order' %}
+<h1>All projects</h1>
+<div class="filters" hidden>
+  <div class="row" role="group" aria-label="Filter by type">
+    <button type="button" data-key="type" data-value="">All types</button>
+    {% for t in site.data.types %}<button type="button" data-key="type" data-value="{{ t.id }}">{{ t.name }}</button>{% endfor %}
+  </div>
+  <div class="row" role="group" aria-label="Filter by status">
+    <button type="button" data-key="status" data-value="">Any status</button>
+    {% for s in site.data.statuses %}<button type="button" data-key="status" data-value="{{ s.id }}">{{ s.name }}</button>{% endfor %}
+  </div>
+</div>
+<p id="count" role="status"></p>
+<div class="grid" id="all">
+  {% for p in projects %}{% include card.html project=p %}{% endfor %}
+</div>
+<p id="empty" hidden>Nothing here yet. Try another filter.</p>

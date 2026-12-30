@@ -1,0 +1,21 @@
+{% assign p = include.project %}
+{% assign body = p.content | strip_html | strip %}
+{% assign href = p.url | relative_url %}
+{% if body == '' and p.links[0].url %}{% assign href = p.links[0].url %}{% endif %}
+{% assign cover = p.image %}
+{% if cover == nil or cover == '' %}
+  {% assign folder = '/images/projects/' | append: p.slug | append: '/' %}
+  {% for f in site.static_files %}{% assign ext = f.extname | downcase %}{% if f.path contains folder and '.jpg .jpeg .png .gif .webp' contains ext %}{% assign cover = f.path %}{% break %}{% endif %}{% endfor %}
+{% endif %}
+{% if cover == nil or cover == '' %}{% assign cover = p.sample_image %}{% endif %}
+<article class="card" data-types="{{ p.types | join: ' ' }}" data-status="{{ p.status }}">
+  <div class="thumb">
+    {% if cover and cover != '' %}<img src="{{ cover | relative_url }}" alt="" loading="lazy">{% else %}<span class="gear"></span>{% endif %}
+  </div>
+  <div class="card-body">
+    <p class="meta"><span class="status {{ p.status }}">{{ p.status }}</span>{% capture when %}{% include date.html p=p %}{% endcapture %}{% if when != '' %}<span>{{ when }}</span>{% endif %}</p>
+    <h3><a href="{{ href }}">{{ p.title }}</a></h3>
+    <p>{{ p.summary }}</p>
+    <p class="tags">{% for id in p.types %}{% assign t = site.data.types | where: 'id', id | first %}<span>{{ t.name | default: id }}</span>{% endfor %}</p>
+  </div>
+</article>

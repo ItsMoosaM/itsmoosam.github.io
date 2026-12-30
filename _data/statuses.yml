@@ -1,0 +1,8 @@
+- id: ongoing
+  name: Ongoing
+- id: completed
+  name: Completed
+- id: hiatus
+  name: On hiatus
+- id: future
+  name: Future

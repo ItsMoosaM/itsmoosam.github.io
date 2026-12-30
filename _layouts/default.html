@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.data.profile.name }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | escape }}">
+  <link rel="icon" href="{{ '/images/favicon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script>(function(d){var m;try{m=localStorage.getItem('motion')}catch(e){}d.dataset.motion=m||(matchMedia('(prefers-reduced-motion: reduce)').matches?'off':'on')})(document.documentElement);</script>
+  <script>
+    // Remember the light/dark choice on every page. window.name is a backup if storage is blocked.
+    (function (d) {
+      function saved() {
+        try { var t = localStorage.getItem('theme'); if (t) return t; } catch (e) {}
+        var m = /theme=(light|dark)/.exec(window.name); return m && m[1];
+      }
+      function apply() { d.dataset.mode = saved() || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); }
+      apply();
+      addEventListener('pageshow', apply);   // back and forward buttons
+      addEventListener('storage', apply);    // other open tabs
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  {% include ambient.html %}
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.data.profile.name }}</a>
+    <nav aria-label="Main">
+      <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
+      <a href="{{ '/projects/' | relative_url }}" {% if page.url contains '/projects/' %}aria-current="page"{% endif %}>Projects</a>
+      <a href="{{ '/#contact' | relative_url }}">Contact</a>
+      <button id="motion" class="theme-btn" type="button" aria-label="Animations"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M7 5h3v14H7zM14 5h3v14h-3z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+      <button id="theme" class="theme-btn" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg></button>
+    </nav>
+  </header>
+  <main id="main">{{ content }}</main>
+  {% include skyline.html %}
+  {% include works.html %}
+  <footer>
+    <ul class="row">
+      {% for s in site.data.profile.socials %}<li><a href="{{ s.url }}">{{ s.label }}</a></li>{% endfor %}
+    </ul>
+    <p>{{ site.data.profile.name }} · {{ site.time | date: '%Y' }}</p>
+  </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

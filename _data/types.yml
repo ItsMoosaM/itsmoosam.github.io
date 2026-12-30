@@ -1,0 +1,11 @@
+# Project categories. To add one, copy two lines, then use its id in a project's `types:`.
+- id: engineering
+  name: Engineering
+- id: gamedev
+  name: Game Development
+- id: animation
+  name: Animation
+- id: web
+  name: Web Development
+- id: other
+  name: Other

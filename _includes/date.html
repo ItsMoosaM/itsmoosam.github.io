@@ -1,0 +1,8 @@
+{%- assign y = include.p.year | append: '' -%}
+{%- if y != '' -%}
+  {%- assign m = include.p.month | append: '' -%}
+  {%- assign names = 'January,February,March,April,May,June,July,August,September,October,November,December' | split: ',' -%}
+  {%- assign n = m | plus: 0 -%}
+  {%- if n > 0 and n < 13 -%}{%- assign i = n | minus: 1 -%}{%- assign m = names[i] -%}{%- endif -%}
+  {%- if m != '' -%}{{ m }} {% endif -%}{{ y }}
+{%- endif -%}

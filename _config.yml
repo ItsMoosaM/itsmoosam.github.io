@@ -1,0 +1,15 @@
+title: Moosa Mughal
+description: Engineering, game development and animation portfolio of Moosa Mughal.
+url: "https://itsmoosam.github.io"
+baseurl: ""
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+
+exclude: [README.md]
