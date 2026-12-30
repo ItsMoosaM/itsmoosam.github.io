@@ -6,7 +6,6 @@ types:
 status: completed
 featured: false
 order: 5
-image: /images/sumo-bot-anim.gif
 tools:
   - ESP32
   - Ultrasonic sensor
