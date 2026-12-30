@@ -1,12 +1,26 @@
 ---
 title: Sumo Bot
 summary: A 3D-printed robot built to find its opponent and push it out of the ring.
-types: [engineering]
+types:
+  - engineering
 status: completed
 featured: false
-image: /images/sumo-bot-anim.gif
-tools: [ESP32, Ultrasonic sensor, Motor driver, 3D printing]
 order: 5
+image: /images/sumo-bot-anim.gif
+tools:
+  - ESP32
+  - Ultrasonic sensor
+  - Motor driver
+  - 3D printing
+gallery:
+  - src: /images/03541639-4880-492a-85b4-c90879a0fda4.jpg
+    caption: Starting off
+  - src: /images/feb40145-d9dd-41b7-93d7-1260dc917418.jpg
+    caption: Mount for battery
+  - src: /images/20260206_183354.jpg
+    caption: With battery
+  - src: /images/ring.jpeg
+    caption: In the wring after 2nd place
 ---
 Our team built a sumo robot and took it to a competition. The goal in robot sumo is to find the other robot and push it out of the ring.
 
