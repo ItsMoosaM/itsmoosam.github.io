@@ -1,11 +1,12 @@
 ---
-title: Sumo Bot New
+title: Sumo Bot
 summary: A 3D-printed robot built to find its opponent and push it out of the ring.
 types:
   - engineering
 status: completed
 featured: false
 order: 5
+image: /images/projects/sumo-bot/sumobot.gif
 tools:
   - ESP32
   - Ultrasonic sensor
