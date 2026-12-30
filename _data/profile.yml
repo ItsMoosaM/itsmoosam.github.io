@@ -1,23 +1,30 @@
-# Everything about YOU lives here. Edit, save, push.
 name: Moosa Mughal
 tagline: Engineer · Learner · Programmer
 photo: /images/profile.jpg
-about: |
+about: >
   Hi, I'm Moosa!
 
-  I'm a mechatronics engineering student who likes building things that move, both on screen and off.
-  Mechatronics brings together mechanics, electronics and code, which suits someone who is curious about all three.
 
-  My projects range from a sumo robot to a platformer made for a game jam, a movie website and a
-  short film animated in Blender. I enjoy picking up new tools, and this site is where I keep track of
+  I'm a mechatronics engineering student who likes building things that move,
+  both on screen and off.
+
+  Mechatronics brings together mechanics, electronics and code, which suits
+  someone who is curious about all three.
+
+
+  My projects range from a sumo robot to a platformer made for a game jam, a
+  movie website and a
+
+  short film animated in Blender. I enjoy picking up new tools, and this site is
+  where I keep track of
+
   what I've built, what I'm working on and what I want to try next.
-# Put a PDF in the files/ folder and set e.g.  resume: /files/resume.pdf
-resume: ""
-
-# Your contact form (same Formspree form as your old site)
+resume: /files/moosa-mughal-resume.pdf
 form_action: https://formspree.io/f/xnnanlva
-
 socials:
-  - { label: GitHub,   url: "https://github.com/ItsMoosaM" }
-  - { label: LinkedIn, url: "https://www.linkedin.com/in/moosamughal/" }
-  - { label: YouTube,  url: "https://www.youtube.com/@itsmoosam" }
+  - label: GitHub
+    url: https://github.com/ItsMoosaM
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/moosamughal/
+  - label: YouTube
+    url: https://www.youtube.com/@itsmoosam
