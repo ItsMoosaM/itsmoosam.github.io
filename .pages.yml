@@ -1,0 +1,84 @@
+# Settings for the form editor at https://app.pagescms.org
+media:
+  input: images
+  output: /images
+
+content:
+  - name: projects
+    label: Projects
+    type: collection
+    path: _projects
+    filename: "{primary}.md"
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: summary, type: string, required: true }
+      - name: types
+        type: select
+        options:
+          multiple: true
+          values:   # keep in step with _data/types.yml
+            - { value: engineering, label: Engineering }
+            - { value: gamedev, label: Game Development }
+            - { value: animation, label: Animation }
+            - { value: web, label: Web Development }
+            - { value: other, label: Other }
+      - { name: status, type: select, required: true, options: { values: [ongoing, completed, hiatus, future] } }
+      - { name: featured, label: Show on home page, type: boolean }
+      - { name: order, label: Order (lower is first), type: number }
+      - { name: year, label: Year (optional), type: string }
+      - { name: month, label: Month (optional), type: select, options: { values: [January, February, March, April, May, June, July, August, September, October, November, December] } }
+      - { name: image, type: image }
+      - { name: sample_image, label: Sample picture (used until you add your own), type: string }
+      - { name: tools, type: string, list: true }
+      - { name: youtube, label: YouTube video ID, type: string }
+      - name: links
+        type: object
+        list: true
+        fields:
+          - { name: label, type: string }
+          - { name: url, type: string }
+      - name: gallery
+        type: object
+        list: true
+        fields:
+          - { name: src, type: image }
+          - { name: caption, type: string }
+      - { name: body, label: Project write-up, type: rich-text }
+
+  - name: profile
+    label: About me and links
+    type: file
+    path: _data/profile.yml
+    fields:
+      - { name: name, type: string }
+      - { name: tagline, type: string }
+      - { name: photo, type: image }
+      - { name: about, type: text }
+      - { name: resume, label: Resume path, type: string }
+      - { name: form_action, label: Contact form address, type: string }
+      - name: socials
+        type: object
+        list: true
+        fields:
+          - { name: label, type: string }
+          - { name: url, type: string }
+
+  - name: skills
+    label: Skills
+    type: file
+    path: _data/skills.yml
+    list: true
+    fields:
+      - { name: group, type: string }
+      - { name: items, type: string, list: true }
+
+  - name: certifications
+    label: Certifications
+    type: file
+    path: _data/certifications.yml
+    list: true
+    fields:
+      - { name: name, type: string }
+      - { name: issuer, type: string }
+      - { name: year, type: string }
+      - { name: url, type: string }
