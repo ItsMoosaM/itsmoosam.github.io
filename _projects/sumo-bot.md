@@ -20,7 +20,7 @@ gallery:
   - src: /images/20260206_183354.jpg
     caption: With battery
   - src: /images/ring.jpeg
-    caption: In the wring after 2nd place
+    caption: In the ring after 2nd place
 ---
 Our team built a sumo robot and took it to a competition. The goal in robot sumo is to find the other robot and push it out of the ring.
 
