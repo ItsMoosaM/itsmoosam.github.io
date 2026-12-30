@@ -402,3 +402,6 @@ header nav a[aria-current],.button{text-shadow:none!important}
 @keyframes leaf{0%,68%{opacity:0;transform:none}70%{opacity:1;transform:none}77%{opacity:1;transform:scaleX(.1) skewY(-22deg)}84%{opacity:1;transform:scaleX(-.9)}86%,100%{opacity:0;transform:scaleX(-.9)}}
 .turner{opacity:0;transform-origin:-46px 162px;animation:turner 6s ease-in-out infinite}
 @keyframes turner{0%,64%{opacity:0;transform:none}68%{opacity:1;transform:none}77%{opacity:1;transform:rotate(-13deg)}84%{opacity:1;transform:rotate(-22deg) scaleX(.82)}88%,100%{opacity:0;transform:none}}
+/* footer dividers run edge to edge */
+footer{max-width:none;width:100%;box-sizing:border-box;margin-left:0;margin-right:0}
+header.top{max-width:none;width:100%;box-sizing:border-box;margin:0;padding-left:max(20px,calc((100% - 1040px)/2));padding-right:max(20px,calc((100% - 1040px)/2))}
