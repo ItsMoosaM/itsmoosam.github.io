@@ -46,7 +46,7 @@ layout: default
   <h2>Gallery</h2>
   <div class="gallery">
     {% for g in page.gallery %}<figure><img src="{{ g.src | relative_url }}" alt="{{ g.caption | escape }}" loading="lazy">{% if g.caption %}<figcaption>{{ g.caption }}</figcaption>{% endif %}</figure>{% endfor %}
-    {% for src in pics %}<figure><img src="{{ src | relative_url }}" alt="{{ page.title | escape }} photo {{ forloop.index }}" loading="lazy"></figure>{% endfor %}
+    {% unless page.gallery.size > 0 %}{% for src in pics %}<figure><img src="{{ src | relative_url }}" alt="{{ page.title | escape }} photo {{ forloop.index }}" loading="lazy"></figure>{% endfor %}{% endunless %}
   </div>
 </section>
 <dialog id="zoom"><img alt=""><form method="dialog"><button>Close</button></form></dialog>

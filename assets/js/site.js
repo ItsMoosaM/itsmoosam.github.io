@@ -81,10 +81,6 @@ const showMotion = () => {
   motionButton.setAttribute('aria-pressed', motionOn());
   motionButton.title = motionOn() ? 'Turn animations off' : 'Turn animations on';
   // the animated sample pictures have still versions
-  document.querySelectorAll('img[src*="-anim"]').forEach(img => {
-    const src = img.getAttribute('src').replace('-anim-still.jpg', '-anim.gif');
-    img.setAttribute('src', motionOn() ? src : src.replace('-anim.gif', '-anim-still.jpg'));
-  });
   document.querySelectorAll('img[src*="samples/"]').forEach(img => {
     const src = img.getAttribute('src').replace('-still.svg', '.svg');
     img.setAttribute('src', motionOn() ? src : src.replace('.svg', '-still.svg'));
