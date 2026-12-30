@@ -41,6 +41,7 @@
   <footer>
     <ul class="row">
       {% for s in site.data.profile.socials %}<li><a href="{{ s.url }}">{{ s.label }}</a></li>{% endfor %}
+      {% if site.data.profile.resume and site.data.profile.resume != '' %}<li><a href="{{ site.data.profile.resume | relative_url }}" target="_blank" rel="noopener">Résumé</a></li>{% endif %}
     </ul>
     <p>{{ site.data.profile.name }} · {{ site.time | date: '%Y' }}</p>
   </footer>
