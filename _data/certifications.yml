@@ -1,8 +1,4 @@
-# The Certifications section stays hidden until there is at least one entry.
-# Copy these lines, remove the # signs and fill them in:
-#
-# - name: Certificate name
-#   issuer: Who issued it
-#   year: 2026
-#   url: https://link-to-proof
-[]
+- name: Certified SOLIDWORKS Associate (CSWA)
+  issuer: Dassault Systèmes
+  year: "2026"
+  url: https://www.credly.com/badges/021071a1-b4dc-4848-852c-83b125852117/public_url
